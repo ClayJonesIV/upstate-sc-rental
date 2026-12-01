@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-11-01T17:32:41.641486+00:00",
-  "month": "2026-11",
+  "fetched_at": "2026-12-01T19:56:30.593252+00:00",
+  "month": "2026-12",
   "sources": [
     "apartment_list",
     "zillow_research"
@@ -11,7 +11,7 @@
   },
   "markets": {
     "greenville": {
-      "zillow_avg": 1563.99,
+      "zillow_avg": 1552.87,
       "zillow_source": "zip+city_blend",
       "zillow_source_detail": "zip-level average across 29601, 29607, 29609, 29615 + Greenville-Anderson, SC",
       "bedrooms": {
@@ -26,19 +26,19 @@
           "source_detail": "Greenville, SC"
         },
         "3": {
-          "averageRent": 1845.51,
+          "averageRent": 1832.39,
           "source": "zillow_derived",
           "source_detail": "Greenville-Anderson, SC"
         },
         "4": {
-          "averageRent": 2111.39,
+          "averageRent": 2096.37,
           "source": "zillow_derived",
           "source_detail": "Greenville-Anderson, SC"
         }
       }
     },
     "spartanburg": {
-      "zillow_avg": 1344.94,
+      "zillow_avg": 1340.99,
       "zillow_source": "zip+city_blend",
       "zillow_source_detail": "zip-level average across 29301, 29303, 29306 + Spartanburg, SC",
       "bedrooms": {
@@ -53,19 +53,19 @@
           "source_detail": "Spartanburg, SC"
         },
         "3": {
-          "averageRent": 1587.03,
+          "averageRent": 1582.37,
           "source": "zillow_derived",
           "source_detail": "Spartanburg, SC"
         },
         "4": {
-          "averageRent": 1815.67,
+          "averageRent": 1810.34,
           "source": "zillow_derived",
           "source_detail": "Spartanburg, SC"
         }
       }
     },
     "anderson": {
-      "zillow_avg": 1322.41,
+      "zillow_avg": 1292.71,
       "zillow_source": "zip+city_blend",
       "zillow_source_detail": "zip-level average across 29621, 29624 + Greenville-Anderson, SC",
       "bedrooms": {
@@ -80,19 +80,19 @@
           "source_detail": "Greenville-Anderson, SC"
         },
         "3": {
-          "averageRent": 1560.44,
+          "averageRent": 1525.4,
           "source": "zillow_derived",
           "source_detail": "Greenville-Anderson, SC"
         },
         "4": {
-          "averageRent": 1785.25,
+          "averageRent": 1745.16,
           "source": "zillow_derived",
           "source_detail": "Greenville-Anderson, SC"
         }
       }
     },
     "simpsonville": {
-      "zillow_avg": 1835.59,
+      "zillow_avg": 1830.97,
       "zillow_source": "zip+city_blend",
       "zillow_source_detail": "zip-level average across 29680, 29681 + Greenville-Anderson, SC",
       "bedrooms": {
@@ -107,19 +107,19 @@
           "source_detail": "Greenville-Anderson, SC"
         },
         "3": {
-          "averageRent": 2166.0,
+          "averageRent": 2160.54,
           "source": "zillow_derived",
           "source_detail": "Greenville-Anderson, SC"
         },
         "4": {
-          "averageRent": 2478.05,
+          "averageRent": 2471.81,
           "source": "zillow_derived",
           "source_detail": "Greenville-Anderson, SC"
         }
       }
     },
     "greer": {
-      "zillow_avg": 1666.18,
+      "zillow_avg": 1659.31,
       "zillow_source": "zip+city_blend",
       "zillow_source_detail": "zip-level average across 29650, 29651 + Greenville-Anderson, SC",
       "bedrooms": {
@@ -134,19 +134,19 @@
           "source_detail": "Greenville-Anderson, SC"
         },
         "3": {
-          "averageRent": 1966.09,
+          "averageRent": 1957.99,
           "source": "zillow_derived",
           "source_detail": "Greenville-Anderson, SC"
         },
         "4": {
-          "averageRent": 2249.34,
+          "averageRent": 2240.07,
           "source": "zillow_derived",
           "source_detail": "Greenville-Anderson, SC"
         }
       }
     },
     "easley": {
-      "zillow_avg": 1668.81,
+      "zillow_avg": 1669.43,
       "zillow_source": "zip+city_blend",
       "zillow_source_detail": "zip-level average across 29640, 29642 + Greenville-Anderson, SC",
       "bedrooms": {
@@ -161,19 +161,19 @@
           "source_detail": "Greenville-Anderson, SC"
         },
         "3": {
-          "averageRent": 1969.2,
+          "averageRent": 1969.93,
           "source": "zillow_derived",
           "source_detail": "Greenville-Anderson, SC"
         },
         "4": {
-          "averageRent": 2252.89,
+          "averageRent": 2253.73,
           "source": "zillow_derived",
           "source_detail": "Greenville-Anderson, SC"
         }
       }
     },
     "piedmont": {
-      "zillow_avg": 1455.42,
+      "zillow_avg": 1470.75,
       "zillow_source": "zip+city_blend",
       "zillow_source_detail": "zip-level average across 29673 + Greenville-Anderson, SC",
       "bedrooms": {
@@ -188,12 +188,12 @@
           "source_detail": "Greenville-Anderson, SC"
         },
         "3": {
-          "averageRent": 1717.4,
+          "averageRent": 1735.48,
           "source": "zillow_derived",
           "source_detail": "Greenville-Anderson, SC"
         },
         "4": {
-          "averageRent": 1964.82,
+          "averageRent": 1985.51,
           "source": "zillow_derived",
           "source_detail": "Greenville-Anderson, SC"
         }
@@ -227,7 +227,7 @@
       }
     },
     "clemson": {
-      "zillow_avg": 1395.84,
+      "zillow_avg": 1318.06,
       "zillow_source": "zip+city_blend",
       "zillow_source_detail": "zip-level average across 29631 + Greenville-Anderson, SC",
       "bedrooms": {
@@ -242,19 +242,19 @@
           "source_detail": "Greenville-Anderson, SC"
         },
         "3": {
-          "averageRent": 1647.09,
+          "averageRent": 1555.31,
           "source": "zillow_derived",
           "source_detail": "Greenville-Anderson, SC"
         },
         "4": {
-          "averageRent": 1884.38,
+          "averageRent": 1779.38,
           "source": "zillow_derived",
           "source_detail": "Greenville-Anderson, SC"
         }
       }
     },
     "seneca": {
-      "zillow_avg": 1419.47,
+      "zillow_avg": 1518.48,
       "zillow_source": "zip+city_blend",
       "zillow_source_detail": "zip-level average across 29678, 29672 + Seneca, SC",
       "bedrooms": {
@@ -269,12 +269,12 @@
           "source_detail": null
         },
         "3": {
-          "averageRent": 1674.97,
+          "averageRent": 1791.81,
           "source": "zillow_derived",
           "source_detail": "Seneca, SC"
         },
         "4": {
-          "averageRent": 1916.28,
+          "averageRent": 2049.95,
           "source": "zillow_derived",
           "source_detail": "Seneca, SC"
         }

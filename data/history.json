@@ -10827,7 +10827,7 @@
       "greenville": {
         "averageRent": 1653.5,
         "medianRent": 1461.75,
-        "averageDaysOnMarket": 30.19,
+        "averageDaysOnMarket": 36.03,
         "medianDaysOnMarket": 2.75,
         "totalListings": 111.25,
         "newListings": 2.0,
@@ -10862,7 +10862,7 @@
       "spartanburg": {
         "averageRent": 1298.67,
         "medianRent": 1153.33,
-        "averageDaysOnMarket": 31.15,
+        "averageDaysOnMarket": 34.93,
         "medianDaysOnMarket": 2.0,
         "totalListings": 95.0,
         "newListings": 0.0,
@@ -10897,7 +10897,7 @@
       "anderson": {
         "averageRent": 1319.5,
         "medianRent": 1310.0,
-        "averageDaysOnMarket": 48.21,
+        "averageDaysOnMarket": 54.69,
         "medianDaysOnMarket": 30.0,
         "totalListings": 47.5,
         "newListings": 0.0,
@@ -10932,7 +10932,7 @@
       "simpsonville": {
         "averageRent": 2004.5,
         "medianRent": 1879.5,
-        "averageDaysOnMarket": 41.06,
+        "averageDaysOnMarket": 47.67,
         "medianDaysOnMarket": 12.5,
         "totalListings": 114.5,
         "newListings": 0.5,
@@ -10967,7 +10967,7 @@
       "greer": {
         "averageRent": 1842.0,
         "medianRent": 1722.5,
-        "averageDaysOnMarket": 34.02,
+        "averageDaysOnMarket": 39.44,
         "medianDaysOnMarket": 4.5,
         "totalListings": 128.0,
         "newListings": 0.0,
@@ -11002,7 +11002,7 @@
       "easley": {
         "averageRent": 1618.0,
         "medianRent": 1497.5,
-        "averageDaysOnMarket": 39.35,
+        "averageDaysOnMarket": 45.18,
         "medianDaysOnMarket": 12.0,
         "totalListings": 53.0,
         "newListings": 0.0,
@@ -11037,7 +11037,7 @@
       "piedmont": {
         "averageRent": 1826.0,
         "medianRent": 1850.0,
-        "averageDaysOnMarket": 24.26,
+        "averageDaysOnMarket": 31.97,
         "medianDaysOnMarket": 7.0,
         "totalListings": 40.0,
         "newListings": 1.0,
@@ -11072,7 +11072,7 @@
       "liberty": {
         "averageRent": 1318.0,
         "medianRent": 1250.0,
-        "averageDaysOnMarket": 69.29,
+        "averageDaysOnMarket": 57.0,
         "medianDaysOnMarket": 31.0,
         "totalListings": 9.0,
         "newListings": 0.0,
@@ -11107,7 +11107,7 @@
       "clemson": {
         "averageRent": 1515.0,
         "medianRent": 1300.0,
-        "averageDaysOnMarket": 95.33,
+        "averageDaysOnMarket": 90.97,
         "medianDaysOnMarket": 35.0,
         "totalListings": 139.0,
         "newListings": 0.0,
@@ -11142,7 +11142,7 @@
       "seneca": {
         "averageRent": 2135.5,
         "medianRent": 2150.0,
-        "averageDaysOnMarket": 70.65,
+        "averageDaysOnMarket": 53.31,
         "medianDaysOnMarket": 47.5,
         "totalListings": 31.0,
         "newListings": 0.0,
@@ -11173,6 +11173,367 @@
           }
         },
         "zillow_avg": 1419.47
+      }
+    }
+  },
+  {
+    "month": "2026-12",
+    "fetched_at": "2026-12-01T19:56:30.738767+00:00",
+    "data_sources": [
+      "rentcast",
+      "apartment_list",
+      "zillow_research"
+    ],
+    "markets": {
+      "greenville": {
+        "averageRent": 1693.0,
+        "medianRent": 1438.75,
+        "averageDaysOnMarket": 37.14,
+        "medianDaysOnMarket": 6.25,
+        "totalListings": 102.0,
+        "newListings": 0.0,
+        "bedrooms": {
+          "1": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1289.0,
+            "rent_source": "apartment_list"
+          },
+          "2": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1494.0,
+            "rent_source": "apartment_list"
+          },
+          "3": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1832.39,
+            "rent_source": "zillow_derived"
+          },
+          "4": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 2096.37,
+            "rent_source": "zillow_derived"
+          }
+        },
+        "zillow_avg": 1552.87
+      },
+      "spartanburg": {
+        "averageRent": 1323.67,
+        "medianRent": 1208.33,
+        "averageDaysOnMarket": 34.4,
+        "medianDaysOnMarket": 2.0,
+        "totalListings": 87.0,
+        "newListings": 0.0,
+        "bedrooms": {
+          "1": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1013.0,
+            "rent_source": "apartment_list"
+          },
+          "2": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1131.0,
+            "rent_source": "apartment_list"
+          },
+          "3": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1582.37,
+            "rent_source": "zillow_derived"
+          },
+          "4": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1810.34,
+            "rent_source": "zillow_derived"
+          }
+        },
+        "zillow_avg": 1340.99
+      },
+      "anderson": {
+        "averageRent": 1296.0,
+        "medianRent": 1345.0,
+        "averageDaysOnMarket": 54.56,
+        "medianDaysOnMarket": 33.5,
+        "totalListings": 51.0,
+        "newListings": 0.0,
+        "bedrooms": {
+          "1": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1029.0,
+            "rent_source": "apartment_list"
+          },
+          "2": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1105.0,
+            "rent_source": "apartment_list"
+          },
+          "3": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1525.4,
+            "rent_source": "zillow_derived"
+          },
+          "4": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1745.16,
+            "rent_source": "zillow_derived"
+          }
+        },
+        "zillow_avg": 1292.71
+      },
+      "simpsonville": {
+        "averageRent": 2020.0,
+        "medianRent": 1968.5,
+        "averageDaysOnMarket": 48.16,
+        "medianDaysOnMarket": 15.5,
+        "totalListings": 111.5,
+        "newListings": 0.5,
+        "bedrooms": {
+          "1": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1029.0,
+            "rent_source": "apartment_list"
+          },
+          "2": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1105.0,
+            "rent_source": "apartment_list"
+          },
+          "3": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 2160.54,
+            "rent_source": "zillow_derived"
+          },
+          "4": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 2471.81,
+            "rent_source": "zillow_derived"
+          }
+        },
+        "zillow_avg": 1830.97
+      },
+      "greer": {
+        "averageRent": 1761.5,
+        "medianRent": 1700.0,
+        "averageDaysOnMarket": 39.66,
+        "medianDaysOnMarket": 8.5,
+        "totalListings": 115.5,
+        "newListings": 0.0,
+        "bedrooms": {
+          "1": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1029.0,
+            "rent_source": "apartment_list"
+          },
+          "2": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1105.0,
+            "rent_source": "apartment_list"
+          },
+          "3": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1957.99,
+            "rent_source": "zillow_derived"
+          },
+          "4": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 2240.07,
+            "rent_source": "zillow_derived"
+          }
+        },
+        "zillow_avg": 1659.31
+      },
+      "easley": {
+        "averageRent": 1597.5,
+        "medianRent": 1472.5,
+        "averageDaysOnMarket": 45.43,
+        "medianDaysOnMarket": 13.0,
+        "totalListings": 47.0,
+        "newListings": 0.0,
+        "bedrooms": {
+          "1": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1029.0,
+            "rent_source": "apartment_list"
+          },
+          "2": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1105.0,
+            "rent_source": "apartment_list"
+          },
+          "3": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1969.93,
+            "rent_source": "zillow_derived"
+          },
+          "4": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 2253.73,
+            "rent_source": "zillow_derived"
+          }
+        },
+        "zillow_avg": 1669.43
+      },
+      "piedmont": {
+        "averageRent": 1755.0,
+        "medianRent": 1750.0,
+        "averageDaysOnMarket": 32.48,
+        "medianDaysOnMarket": 14.0,
+        "totalListings": 37.0,
+        "newListings": 0.0,
+        "bedrooms": {
+          "1": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1029.0,
+            "rent_source": "apartment_list"
+          },
+          "2": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1105.0,
+            "rent_source": "apartment_list"
+          },
+          "3": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1735.48,
+            "rent_source": "zillow_derived"
+          },
+          "4": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1985.51,
+            "rent_source": "zillow_derived"
+          }
+        },
+        "zillow_avg": 1470.75
+      },
+      "liberty": {
+        "averageRent": 1506.0,
+        "medianRent": 1300.0,
+        "averageDaysOnMarket": 57.2,
+        "medianDaysOnMarket": 18.0,
+        "totalListings": 7.0,
+        "newListings": 0.0,
+        "bedrooms": {
+          "1": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1029.0,
+            "rent_source": "apartment_list"
+          },
+          "2": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1105.0,
+            "rent_source": "apartment_list"
+          },
+          "3": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": null,
+            "rent_source": "unavailable"
+          },
+          "4": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": null,
+            "rent_source": "unavailable"
+          }
+        },
+        "zillow_avg": null
+      },
+      "clemson": {
+        "averageRent": 1632.0,
+        "medianRent": 1400.0,
+        "averageDaysOnMarket": 91.7,
+        "medianDaysOnMarket": 41.0,
+        "totalListings": 144.0,
+        "newListings": 0.0,
+        "bedrooms": {
+          "1": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1029.0,
+            "rent_source": "apartment_list"
+          },
+          "2": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1105.0,
+            "rent_source": "apartment_list"
+          },
+          "3": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1555.31,
+            "rent_source": "zillow_derived"
+          },
+          "4": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1779.38,
+            "rent_source": "zillow_derived"
+          }
+        },
+        "zillow_avg": 1318.06
+      },
+      "seneca": {
+        "averageRent": 2277.0,
+        "medianRent": 2187.5,
+        "averageDaysOnMarket": 52.95,
+        "medianDaysOnMarket": 37.5,
+        "totalListings": 33.5,
+        "newListings": 0.0,
+        "bedrooms": {
+          "1": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": null,
+            "rent_source": "unavailable"
+          },
+          "2": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": null,
+            "rent_source": "unavailable"
+          },
+          "3": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 1791.81,
+            "rent_source": "zillow_derived"
+          },
+          "4": {
+            "averageDaysOnMarket": null,
+            "totalListings": null,
+            "averageRent": 2049.95,
+            "rent_source": "zillow_derived"
+          }
+        },
+        "zillow_avg": 1518.48
       }
     }
   }
