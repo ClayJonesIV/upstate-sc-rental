@@ -2,7 +2,8 @@ name: Monthly Rental Market Refresh
 
 on:
   schedule:
-    - cron: '0 12 1 * *'
+    - cron: '17 7 1 * *'
+      timezone: 'America/New_York'
   workflow_dispatch:
     inputs:
       run_mode:
